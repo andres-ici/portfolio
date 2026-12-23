@@ -1,6 +1,8 @@
 import React from "react";
 import premioUFRO from "../assets/images/PremioUFRO.webp";
 import premioCID from "../assets/images/PremioCID.webp";
+import certificadoSiemens from "../assets/images/CertificadoSiemensPLC.webp";
+import certificadoPowerBI from "../assets/images/CertificadoPowerBI.webp";
 import cvPdf from "../assets/images/CV_Andres_Carrasco.pdf";
 import PictureAsPdfIcon from "@mui/icons-material/PictureAsPdf";
 import DownloadIcon from "@mui/icons-material/Download";
@@ -24,6 +26,22 @@ const awards = [
       "Mejor Titulado de la Promoción 2025 de Ingeniería Civil Electrónica, con nota final de titulación 6,7 y aprobación con distinción máxima.",
     href: "https://i.imgur.com/YuvRTv1.jpeg",
   },
+  {
+    image: certificadoSiemens,
+    alt: "Certificado del curso Siemens PLC and TIA Portal Essentials",
+    title: "Siemens PLC and TIA Portal Essentials",
+    description:
+      "Curso de Packt en Coursera sobre PLC Siemens S7-1200 y TIA Portal, terminado en diciembre de 2026. Certificado verificable en línea.",
+    href: "https://coursera.org/verify/EH4GN250JYGW",
+  },
+  {
+    image: certificadoPowerBI,
+    alt: "Certificado del curso Power BI de Santander Open Academy",
+    title: "Power BI",
+    description:
+      "Curso de Santander Open Academy de 8 horas, terminado en noviembre de 2026.",
+    href: certificadoPowerBI,
+  },
 ];
 
 function Project() {
@@ -32,10 +50,10 @@ function Project() {
       <div className="section__inner">
         <div className="section-heading">
           <p className="eyebrow">03 / Reconocimientos</p>
-          <h2>Reconocimientos y CV</h2>
+          <h2>Reconocimientos, certificados y CV</h2>
           <p>
-            Distinciones académicas y trayectoria de titulación, junto al
-            currículum vitae actualizado.
+            Distinciones académicas y cursos certificados, junto al currículum
+            vitae actualizado.
           </p>
         </div>
 

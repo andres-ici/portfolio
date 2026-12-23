@@ -7,10 +7,10 @@ import "../assets/styles/Timeline.scss";
 const experience = [
   {
     date: "Ene 2025 – Jun 2025",
-    title: "Ingeniero Civil Electrónico – Memoria de Título",
+    title: "Memorista de Título – Control de Procesos, Planta de Molibdeno",
     organization: "Compañía Minera Doña Inés de Collahuasi SCM",
     description:
-      "Me incorporé al final del overhaul de la planta de molibdeno para ejecutar la puesta en marcha y definir los puntos de operación de los hidrociclones. Caractericé el funcionamiento previo con datos históricos, implementé lógicas de control en DCS Emerson y entrevisté a operadores. La integración elevó entre 5 y 10 puntos la ley final.",
+      "Participé en la puesta en marcha de los hidrociclones tras el overhaul de la planta. Definí puntos de operación con datos de PI ProcessBook, diseñé alarmas y modos operativos para DCS Emerson DeltaV y revisé su implementación. También elaboré procedimientos de pruebas y capacité a los operadores. Contribuí a elevar entre 5 y 10 puntos porcentuales la ley de molibdeno en concentrado.",
   },
   {
     date: "Jun 2024 – Jun 2025",
@@ -22,26 +22,34 @@ const experience = [
   },
   {
     date: "Ago 2023 – Dic 2024",
-    title: "Ingeniero de Proyectos – Control Automático",
+    title: "Integrante de Proyecto – Control Automático",
     organization: "Proyecto de Seguimiento Solar – Universidad de La Frontera",
     description:
-      "Integré un equipo de tres personas que desarrolló un prototipo de seguidor solar. Diseñé e implementé un control PI sobre ESP32, con sensor de norte magnético y motores paso a paso con engranajes. Las pruebas confirmaron una ganancia energética de 10 a 15 %.",
+      "Diseñé e implementé, en un equipo de tres personas, el control PI sobre ESP32 de un seguidor solar de dos ejes, con sensor de norte magnético, cálculo de posición solar y motores paso a paso. Las pruebas en exterior mostraron una ganancia energética de 10 a 15 % frente a operar sin algoritmo.",
   },
   {
     date: "Mar 2023 – Dic 2024",
-    title: "Ingeniero de Proyectos – Automatización y TI",
+    title: "Integrante de Proyecto – Automatización y TI",
     organization:
       "Línea Integradora de Formación en Ingeniería y Ciencias (LIFIC) – UFRO",
     description:
-      "Desarrollé con Google Apps Script soluciones de inventario y asistencia con códigos QR y una base de datos SQL con interfaz en Google Sheets. Integré un script en Python con el sistema PHP de la universidad para transferir la asistencia a los servidores oficiales, eliminando la carga manual.",
+      "Automaticé el inventario y la asistencia con códigos QR, Google Apps Script, SQL y Google Sheets, reemplazando el registro manual en Excel; lo usaron más de 500 estudiantes por semestre. Integré un script en Python con el sistema PHP de la universidad para traspasar la asistencia.",
+  },
+  {
+    date: "Mar 2024 – Jul 2024",
+    title: "Integrante de Proyecto Capstone – Electrónica y Telemetría",
+    organization:
+      "Proyecto Capstone de Monitoreo Climático – Universidad de La Frontera",
+    description:
+      "Monté una estación de clima con ESP32 y sensores, y programé el envío de sus datos por red móvil 2G (GSM/GPRS) con un módulo SIM800L a una base de datos, para su monitoreo remoto.",
   },
   {
     date: "Ago 2021 – Dic 2022",
-    title: "Ayudante de Laboratorio – Sensores y Arduino",
+    title: "Ayudante de Laboratorio – Microcontroladores y Sensores",
     organization:
-      "Línea Integradora de Formación en Ingeniería y Ciencias (LIFIC) – UFRO",
+      "Facultad de Ingeniería y Ciencias – Universidad de La Frontera",
     description:
-      "Ayudante de Microcontroladores y Sensores, asignatura transversal a las carreras de ingeniería, con grupos de más de 20 estudiantes. Elaboré guías, ejercicios y presentaciones, y apoyé las prácticas de sensores y Arduino.",
+      "Ayudante durante tres semestres de esta asignatura transversal a las carreras de ingeniería, con grupos de más de 20 estudiantes. Elaboré guías, ejercicios y presentaciones, y apoyé las prácticas de sensores y Arduino.",
   },
   {
     date: "Ago 2020 – Ago 2022",
@@ -49,7 +57,7 @@ const experience = [
     organization:
       "Facultad de Ingeniería y Ciencias – Universidad de La Frontera",
     description:
-      "Ayudante de la asignatura Programación de Computadores (C/C++) durante cuatro semestres. Conduje sesiones semanales con ejercicios de dificultad creciente, resolví dudas y corregí talleres y quizzes.",
+      "Ayudante de la asignatura Programación de Computadores (C/C++) durante cuatro semestres. Conduje sesiones semanales con ejercicios de dificultad creciente, resolví dudas y corregí talleres y quices.",
   },
   {
     date: "Mar 2021 – Ago 2021",
