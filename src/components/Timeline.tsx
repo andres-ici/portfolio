@@ -10,7 +10,7 @@ const experience = [
     title: "Memorista de Título – Control de Procesos, Planta de Molibdeno",
     organization: "Compañía Minera Doña Inés de Collahuasi SCM",
     description:
-      "Participé en la puesta en marcha de los hidrociclones tras el overhaul de la planta. Definí puntos de operación con datos de PI ProcessBook, diseñé alarmas y modos operativos para DCS Emerson DeltaV y revisé su implementación. También elaboré procedimientos de pruebas y capacité a los operadores. Contribuí a elevar entre 5 y 10 puntos porcentuales la ley de molibdeno en concentrado.",
+      "Participé en la puesta en marcha de los hidrociclones de la planta. Definí puntos de operación con datos de PI ProcessBook, diseñé alarmas y modos operativos para DCS Emerson DeltaV y revisé su implementación. También elaboré procedimientos de pruebas y capacité a los operadores. Contribuí a elevar entre 5 y 10 puntos porcentuales la ley de molibdeno en concentrado.",
   },
   {
     date: "Jun 2024 – Jun 2025",
